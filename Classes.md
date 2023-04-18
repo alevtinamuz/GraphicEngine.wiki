@@ -1,12 +1,8 @@
 There is some information about assignment class.
 
-```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
-```
-
+```white
 from src.classes import *
+```
 Classes includes all essential objects to work with three dimensions. This would be: Matrix, Vector, Point, VectorSpace, CoordinateSystem.
 
 Matrix
