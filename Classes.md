@@ -1,41 +1,48 @@
-#### Classes
+### **Classes**
 There is some information about assignment class.
-### Usage in Classes definitions
-``
+### **Usage in Classes definitions**
+```
 from classes import *
-``
-Classes includes all essential objects to work with three dimensions. This would be: Matrix, Vector, Point, VectorSpace, CoordinateSystem.
+```
+Classes includes all essential objects to work with three dimensions. 
+This would be: Matrix, Vector, Point, VectorSpace, CoordinateSystem.
 
 Matrix
 Initialization example:
 
-m = Matrix([[1, 2], [3, 4]])
+```
+matrix = Matrix([[1, 2], [3, 4]])
+```
 Initialization can be provided, using list[list[float]] and Vector.
 
 Example of usage:
+```
+from classes import *
 
-from src.classes import *
+matrix_1 = Matrix([[1, 2], [3, 4]])
+matrix_2 = Matrix([[4, 5], [1, 2]])
 
-m1 = Matrix([[1, 2], [3, 4]])
-m2 = Matrix([[4, 5], [1, 2]])
+mmatrix_3 = (matrix_1 + matrix_2).transpose()
+matrix_3_transposed = matrix_3.transpose()
+matrix_3_determinant = matrix_3.determinant()
 
-m3 = (m1+m2).transpose()
-m3_transposed = m3.transpose()
-m3_determinant = m3.determinant()
+m4 = ((matrix_1 * matrix_2)/matrix_3)*2
 
-m4 = ((m1 * m2)/m3)*2
+element = matrix_4[0][0]
 
-elem = m4[0][0]
+matrix_1[0][0] = element
 
-m1[0][0] = elem
-
-print(m1.inverse())
+print(matrix_1.inverse())
+```
 Fields:
 
-data - return elements of given matrix in list[list[int, float]] type.
-rows - return number of rows of given matrix.
-columns - return number of columns of given matrix.
-Methods of Matrix are inherited in Vector.
+> data - return elements of given matrix in list[list[int, float]] type.
+
+> rows - return number of rows of given matrix.
+
+> columns - return number of columns of given matrix.
+
+> Methods of Matrix are inherited in Vector.
 
 All methods are called like that: <class_name>.<method_name>(<parameters>)
 
@@ -43,56 +50,79 @@ Explanation for methods description: <method_name>(<parameter>: <input_type>) ->
 
 Methods:
 
-zero_matrix(rows: int, columns: int) -> Matrix - create a matrix, filled with zeros and size, according to input parameters.
-identity_matrix(size: int) -> Matrix - create an identity matrix (it should be quadratic, so there is only one parameter of size).
-matrix.copy() -> Matrix - create a copy of matrix, given before '.'.
-transpose() -> Matrix - create a transposed version of given matrix.
-determinant() -> float - find a determinant of given matrix.
-inverse() -> Matrix - create an inverted of given matrix.
-gram() -> Matrix - create a gram matrix, bases in given matrix.
-rotate(axes_indecies: list[int], angle: float) -> Matrix - create a rotated matrix by two given axes and angle.
+> zero_matrix(rows: int, columns: int) -> Matrix - create a matrix, filled with zeros and size, according to input parameters.
+
+> identity_matrix(size: int) -> Matrix - create an identity matrix (it should be quadratic, so there is only one parameter of size).
+
+> matrix.copy() -> Matrix - create a copy of matrix, given before '.'.
+
+> transpose() -> Matrix - create a transposed version of given matrix.
+
+> determinant() -> float - find a determinant of given matrix.
+
+> inverse() -> Matrix - create an inverted of given matrix.
+
+> gram() -> Matrix - create a gram matrix, bases in given matrix.
+
+> rotate(axes_indecies: list[int], angle: float) -> Matrix - create a rotated matrix by two given axes and angle.
+
 Also this class supports usual arithmetic operations, that are allowed with matrices. So are they:
 
-matrix1 + matrix2 -> Matrix
-matrix1 - matrix2 -> Matrix
-matrix1 * matrix2 -> Matrix (matrices should be of correct size, like: nxm * mxr, where n, m, r are of real type)
-matrix1 == matrix2 -> Boolean
-matrix * {float, int} == {float, int} * matrix -> Matrix
-matrix1 / matrix2 -> Matrix (returns multiply of matrix1 and inverted matrix2)
-matrix / {int, float} -> Matrix
+> matrix_1 + matrix_2 -> Matrix
+
+> matrix_1 - matrix_2 -> Matrix
+
+> matrix_1 * matrix_2 -> Matrix (matrices should be of correct size, like: n x m * m x r, where n, m, r are of real type)
+
+> matrix_1 == matrix2 -> Boolean
+
+> matrix * {float, int} == {float, int} * matrix -> Matrix
+
+> matrix_1 / matrix_2 -> Matrix (returns multiply of matrix1 and inverted matrix2)
+
+> matrix / {int, float} -> Matrix
+
 There are several functions, providing more comfort while working with that code. For example:
 
-matrix[i][j] - return an element, placed on row i and column j.
-matrix[i][j] = {float, int} - place an int or float element in row i and column j.
-Vector
+> matrix[i][j] - return an element, placed on row i and column j.
+
+> matrix[i][j] = {float, int} - place an int or float element in row i and column j.
+
+### Vector
 Initialization example:
 
-v = Vector([1, 2, 3]) # horizontal vector
-v = Vector([[1], [2], [3]]) # vertical vector
+> vector_1 = Vector([1, 2, 3]) # horizontal vector
+
+> vector_2 = Vector([1], [2], [3]) # vertical vector
+
 Initialization can be provided, using list[list[float]] and Matrix.
 
 Example of usage:
+```
+from classes import *
 
-from src.classes import *
+vector_1 = Vector([1, 2, 3])
+vector_2 = Matrix([1, 2, 4])
 
-v1 = Vector([1, 2, 3])
-v2 = Matrix([1, 2, 4])
+vector_3 = (vector_1 + vector_2).transpose()
+vector_3_transposed = vector_3.transpose()
 
-v3 = (v1+v2).transpose()
-v3_transposed = v3.transpose()
+scalar = (vector_1 & vector_3)*2
 
-scalar = (v1&v3)*2
+element = vector_4[0][0]
 
-elem = v4[0][0]
+vector_1[0][0] = element
 
-v1[0][0] = elem
-
-print(v1**v2)
+print(vector_1 ** vector_2)
+```
 Fields:
 
-values - return elements of given vector in list[int, float] or list[list[int, float]] type (depends on horizontal or vertical the vector is).
-size - return a size of given vector.
-is_transposed - return a boolean value (if given vector is horizontal, the field would be False, if vertical - True).
+> values - return elements of given vector in list[int, float] or list[list[int, float]] type (depends on horizontal or vertical the vector is).
+
+> size - return a size of given vector.
+
+> is_transposed - return a boolean value (if given vector is horizontal, the field would be False, if vertical - True).
+
 Methods of Vector are inherited from Matrix.
 
 All methods are called like that: <class_name>.<method_name>(<parameters>)
@@ -101,57 +131,83 @@ Explanation for methods description: <method_name>(<parameter>: <input_type>) ->
 
 Methods:
 
-as_matrix() -> Matrix - return a matrix version of given vector.
-transpose() -> Vector - create a transposed version of given vector.
-rotate(axes_indecies: list[int], angle: float) -> Vector - create a rotated vector by two given axes and angle (n-dimensional rotation).
-len() -> {int, float} - return length of a vector.
+> as_matrix() -> Matrix - return a matrix version of given vector.
+
+> transpose() -> Vector - create a transposed version of given vector.
+
+> rotate(axes_indecies: list[int], angle: float) -> Vector - create a rotated vector by two given axes and angle (n-dimensional rotation).
+
+> len() -> {int, float} - return length of a vector.
+
 Also this class supports usual arithmetic operations, that are allowed with matrices. So are they:
 
-vector1 + vector2 -> Vector
-vector1 - vector2 -> Vector
-vector1 * vector2 -> Vector (vector should be of correct size, like: 1xm * mx1, where m if of real type)
-vector1 ** vector2 -> Vector (vector product of given vectors in arbitrary VectorSpace)
-vector1 & vector2 -> {int, float} (scalar product of two given vectors)
-vector1 == vector2 -> Boolean
-vector * {float, int} == {float, int} * vector -> Vector
-vector / {int, float} -> Vector
+> vector_1 + vector_2 -> Vector
+
+> vector_1 - vector_2 -> Vector
+
+> vector_1 * vector_2 -> Vector (vector should be of correct size, like: 1xm * mx1, where m if of real type)
+
+> vector_1 ** vector_2 -> Vector (vector product of given vectors in arbitrary VectorSpace)
+
+> vector_1 & vector_2 -> {int, float} (scalar product of two given vectors)
+
+> vector_1 == vector_2 -> Boolean
+
+> vector * {float, int} == {float, int} * vector -> Vector
+
+> vector / {int, float} -> Vector
+
 There are several functions, providing more comfort while working with that code. For example:
 
-vector[i] - return an element, placed on position i.
-vector[i] = {float, int} - place an int or float element in position i.
-Point
+> vector[i] - return an element, placed on position i.
+> vector[i] = {float, int} - place an int or float element in position i.
+### Point
 Initialization example:
 
-p = Point([1, 2, 3])
+```
+point = Point([1, 2, 3])
+```
 Fields:
 
-size - return a size of given point.
+> size - return a size of given point.
+
 There are only three operations allowed within this class, due to geometric logic.
 
-point1 == point2 -> Boolean
-point + vector == vector + point -> Point
-point - vector -> Point
-VectorSpace
-Initialization example:
+> point_1 == point_2 -> Boolean
 
-vs = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
+> point + vector == vector + point -> Point
+
+> point - vector -> Point
+
+### VectorSpace
+Initialization example:
+```
+vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
+```
 Initialization can be provided, using only list[Vector].
 
 Fields:
 
-basis - return a Matrix of basis vectors.
-size - return a size of basis (number of vectors in basis).
+> basis - return a Matrix of basis vectors.
+
+> size - return a size of basis (number of vectors in basis).
+
 Methods:
 
-scalar_product(vector1: Vector, vector2: Vector) -> {int, float} - return a scalar product in arbitrary VectorSpace.
-as_vector(point: Point) -> Vector - return a radius-vector of a given point in arbitrary VectorSpace.
-CoordinateSystem
+> scalar_product(vector_1: Vector, vector_2: Vector) -> {int, float} - return a scalar product in arbitrary VectorSpace.
+
+> as_vector(point: Point) -> Vector - return a radius-vector of a given point in arbitrary VectorSpace.
+
+### CoordinateSystem
 Fields:
 
-initial_point - return a point of Point type, that if fundamental in coordinate system.
-vs - return a VectorSpace type object.
-Initialization example:
+> initial_point - return a point of Point type, that if fundamental in coordinate system.
 
-p = Point([1, 2, 3])
-vs = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
-coordinate_system = CoordinateSystem(p, vs)
+> vs - return a VectorSpace type object.
+
+Initialization example:
+```
+point = Point([1, 2, 3])
+vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
+coordinate_system = CoordinateSystem(point, vector_space)
+```
