@@ -1,9 +1,9 @@
 #### Classes
 There is some information about assignment class.
-
-`
-from src.classes import *
-`
+### Usage in Classes definitions
+``
+from classes import *
+``
 Classes includes all essential objects to work with three dimensions. This would be: Matrix, Vector, Point, VectorSpace, CoordinateSystem.
 
 Matrix
