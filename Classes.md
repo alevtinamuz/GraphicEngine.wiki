@@ -1,6 +1,6 @@
 There is some information about assignment class.
 
-```white
+```ruby
 from src.classes import *
 ```
 Classes includes all essential objects to work with three dimensions. This would be: Matrix, Vector, Point, VectorSpace, CoordinateSystem.
