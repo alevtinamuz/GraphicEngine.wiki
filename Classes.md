@@ -1,7 +1,6 @@
 There is some information about assignment class.
 
-```ruby
-require 'redcarpet'
+```
 from src.classes import *
 ```
 ```ruby
