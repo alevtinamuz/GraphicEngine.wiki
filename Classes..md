@@ -98,10 +98,12 @@ matrix_2 = Matrix([[2.0, 3.0],
                    [8.5, 8.0]])
 
 matrix_determinant = matrix_1.determinant()
-matrix_inverse = matrix_1.inverse()
+matrix_inverse = matrix_1.inverse() 
+# or matrix_inverse = ~matrix_1
 matrix_transpose = matrix_1.transpose()
 matrix_identity = Matrix.identity(5)
 matrix_gram = matrix_1.gram()
+rotation_matrix = matrix_1.rotate(1, 0, 90)
 
 matrix_additional = matrix_1 + matrix_2
 matrix_difference = matrix_1 - matrix_2
@@ -110,7 +112,6 @@ multiplying_of_two_matrices = matrix_1 * matrix_2
 # The operation of multiplying two matrices is feasible only if the number of columns 
 # in the first multiplier is equal to the number of rows in the second.
 matrix_division = matrix_1 / 8
-rotation_matrix = matrix_1.rotate(1, 0, 90)
 ```
 
 ***
