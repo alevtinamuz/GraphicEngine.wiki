@@ -39,7 +39,8 @@ matrix = Matrix([[1, 2], [3, 4]])
 Initialization can be provided, using list[list[float]] and Vector.
 
 Example of usage:
-```
+
+```python
 from classes import *
 
 matrix_1 = Matrix([[1, 2], [3, 4]])
@@ -57,6 +58,7 @@ matrix_1[0][0] = element
 
 print(matrix_1.inverse())
 ```
+
 Fields:
 
 > data - return elements of given matrix in list[list[int, float]] type.
