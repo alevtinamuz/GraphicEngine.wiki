@@ -2,120 +2,120 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 ***
 
-### **Classes**
+# **Classes**
 
-There are four classes for working with dimensions:
+**There are four classes for working with dimensions:**
 
-* Matrix
+* [Matrix](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#matrix)
 
-* Vector
+* [Vector](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#vector)
 
-* Point
+* [Point](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#point)
 
-* VectorSpace
+* [VectorSpace](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#vectorspace)
 
-* CoordinateSystem
+* [CoordinateSystem](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#coordinatesystem)
 
-This command will import classes into code:
+**This command will import this classes:**
 
 ```python
-from classes import *
+from math_classes import *
 ```
 
 ***
 
-### **Matrix**
+# **Matrix**
 
-Initialization example:
+**Fields:**
 
-```python
-matrix = Matrix([[1, 2], [3, 4]])
-```
+* `elements` - return elements of given matrix in `list[list[float]]` type.
 
-| 1 | 2 |
-|:---:|:---:|
-| 3 | 4 |
+* `rows` - return number of rows of given matrix.
 
-Initialization can be provided, using list[list[float]] and Vector.
+* `columns` - return number of columns of given matrix.
 
-Example of usage:
+**Initialization example:**
 
 ```python
-from classes import *
+matrix = Matrix([[1.0, 2.0],
+                 [3.0, 4.0],
+                 [5.0, 6.0]]).
 
-matrix_1 = Matrix([[1, 2], [3, 4]])
-matrix_2 = Matrix([[4, 5], [1, 2]])
-
-mmatrix_3 = (matrix_1 + matrix_2).transpose()
-matrix_3_transposed = matrix_3.transpose()
-matrix_3_determinant = matrix_3.determinant()
-
-m4 = ((matrix_1 * matrix_2)/matrix_3)*2
-
-element = matrix_4[0][0]
-
-matrix_1[0][0] = element
-
-print(matrix_1.inverse())
+# elements = [[1.0, 2.0], [3.0, 4.0], [5.0, 6.0]]
+# rows = 3
+# columns = 2
 ```
 
-Fields:
+**Methods:**
 
-> data - return elements of given matrix in list[list[int, float]] type.
+* `determinant(Matrix)` -> `float` - find a determinant of given matrix.
 
-> rows - return number of rows of given matrix.
+* `inverse(Matrix)` -> `Matrix` - calculates and returns the inverse version of given matrix.
 
-> columns - return number of columns of given matrix.
+* `transpose(Matrix)` -> `Matrix` - returns a transposed version of given matrix.
 
-> Methods of Matrix are inherited in Vector.
+* `identity(size: int)` -> `Matrix` - returns an identity matrix specified size (n×n).
 
-All methods are called like that: <class_name>.<method_name>(<parameters>)
+* `gram(Matrix)` -> `Matrix` - returns a gram matrix created from a given matrix.
 
-Explanation for methods description: <method_name>(<parameter>: <input_type>) -> <output_type>
+* `rotate(i element: int, j element: int, angle: float)` -> `Matrix` - returns a rotated matrix in n-dimensional space. 
 
-Methods:
+> Explanation for methods description: `method_name(parameter: input_type)` -> `output_type`
 
-> zero_matrix(rows: int, columns: int) -> Matrix - create a matrix, filled with zeros and size, according to input parameters.
+**Available matrix operations:**
 
-> identity_matrix(size: int) -> Matrix - create an identity matrix (it should be quadratic, so there is only one parameter of size).
+* `Matrix` + `Matrix` -> `Matrix`
 
-> matrix.copy() -> Matrix - create a copy of matrix, given before '.'.
+* `Matrix` - `Matrix` -> `Matrix`
 
-> transpose() -> Matrix - create a transposed version of given matrix.
+* `Matrix` * `float` -> `Matrix`
 
-> determinant() -> float - find a determinant of given matrix.
+* `float` * `Matrix` -> `Matrix`
 
-> inverse() -> Matrix - create an inverted of given matrix.
+* `Matrix` * `Matrix` -> `Matrix`
 
-> gram() -> Matrix - create a gram matrix, bases in given matrix.
+> The operation of multiplying two matrices is feasible only if the number of columns 
+in the first multiplier is equal to the number of rows in the second.
 
-> rotate(axes_indecies: list[int], angle: float) -> Matrix - create a rotated matrix by two given axes and angle.
+* `Matrix` == `Matrix` -> `bool`
 
-Also this class supports usual arithmetic operations, that are allowed with matrices. So are they:
+* `~Matrix` -> `Matrix` 
+> Operator `~` returns inverse matrix.
 
-> matrix_1 + matrix_2 -> Matrix
+* `Matrix` / `float` -> `Matrix`
 
-> matrix_1 - matrix_2 -> Matrix
+**Usage example:**
 
-> matrix_1 * matrix_2 -> Matrix (matrices should be of correct size, like: n x m * m x r, where n, m, r are of real type)
+```python
+from math_classes import *
 
-> matrix_1 == matrix2 -> Boolean
+matrix_1 = Matrix([[2.0, 3.0],
+                   [5.1, 3.8],
+                   [8.5, 8.0]])
 
-> matrix * {float, int} == {float, int} * matrix -> Matrix
+matrix_2 = Matrix([[2.0, 3.0],
+                   [5.1, 3.8],
+                   [8.5, 8.0]])
 
-> matrix_1 / matrix_2 -> Matrix (returns multiply of matrix1 and inverted matrix2)
+matrix_determinant = matrix_1.determinant()
+matrix_inverse = matrix_1.inverse()
+matrix_transpose = matrix_1.transpose()
+matrix_identity = Matrix.identity(5)
+matrix_gram = matrix_1.gram()
 
-> matrix / {int, float} -> Matrix
-
-There are several functions, providing more comfort while working with that code. For example:
-
-> matrix[i][j] - return an element, placed on row i and column j.
-
-> matrix[i][j] = {float, int} - place an int or float element in row i and column j.
+matrix_additional = matrix_1 + matrix_2
+matrix_difference = matrix_1 - matrix_2
+multiply_matrix_by_scalar = 5 * matrix_1 * 8
+multiplying_of_two_matrices = matrix_1 * matrix_2
+# The operation of multiplying two matrices is feasible only if the number of columns 
+# in the first multiplier is equal to the number of rows in the second.
+matrix_division = matrix_1 / 8
+rotation_matrix = matrix_1.rotate(1, 0, 90)
+```
 
 ***
 
-### **Vector**
+# **Vector**
 
 Initialization example:
 
@@ -192,7 +192,7 @@ There are several functions, providing more comfort while working with that code
 
 ***
 
-### **Point**
+# **Point**
 
 Initialization example:
 
@@ -213,7 +213,7 @@ There are only three operations allowed within this class, due to geometric logi
 
 ***
 
-### **VectorSpace**
+# **VectorSpace**
 
 Initialization example:
 ```
@@ -235,7 +235,7 @@ Methods:
 
 ***
 
-### **CoordinateSystem**
+# **CoordinateSystem**
 
 Fields:
 
