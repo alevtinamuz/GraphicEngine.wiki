@@ -31,6 +31,11 @@ Initialization example:
 ```python
 matrix = Matrix([[1, 2], [3, 4]])
 ```
+
+| 1 | 2 |
+|:---:|:---:|
+| 3 | 4 |
+
 Initialization can be provided, using list[list[float]] and Vector.
 
 Example of usage:
