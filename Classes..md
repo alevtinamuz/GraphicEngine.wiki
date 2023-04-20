@@ -118,15 +118,76 @@ matrix_division = matrix_1 / 8
 
 # **Vector**
 
-Initialization example:
+**Fields:**
 
-> vector_1 = Vector([1, 2, 3]) # horizontal vector
+* `vector` - returns elements of given vector in `list[float]` or `list[list[float]]` type.
 
-> vector_2 = Vector([1], [2], [3]) # vertical vector
+* `dimension` - returns size of given vector.
 
-Initialization can be provided, using list[list[float]] and Matrix.
+* `is_transpose` - returns a `bool` value (if vector is horizontal = False, if vector is vertical = True).
 
-Example of usage:
+**Initialization example:**
+
+```python
+vector_1 = Vector([1.0, 2.0, 3.0])
+
+#vector = [1.0, 2.0, 3.0]
+#dimension = 3
+#is_transpose = False
+
+vector_2 = Vector([1.0], [2.0], [3.0])
+#vector = [[1.0], [2.0], [3.0]]
+#dimension = 3
+#is_transpose = True
+```
+
+**Methods:**
+
+> Methods of `Vector` are inherited from `Matrix`.
+
+* `as_matrix(Vector)` -> `Matrix` - returns a matrix version of given vector.
+
+* `scalar_product(Vector, Vector)` -> `float` - returns scalar product of two given vectors.
+
+* `vector_product(Vector, Vector)` -> `Vector` - returns vector product of two given vectors.
+
+* `length(Vector)` -> `float` - returns length of given vector.
+
+* `transpose(Vector)` -> `Vector` - returns transpose version of given vector.
+
+* `rotate(i element: int, j element: int, angle: float)` -> `Vector` - returns a rotated Vector in n-dimensional space. 
+
+> Explanation for methods description: `method_name(parameter: input_type)` -> `output_type`
+
+**Available matrix operations:**
+
+* `Vector` + `Vector` -> `Vector`
+
+* `Vector` - `Vector` -> `Vector`
+
+* `Vector` * `float` -> `Vector`
+
+* `float` * `Vector` -> `Vector`
+
+* `Vector` * `Vector` -> `Vector`
+
+> The operation of multiplying two vector is feasible only if the number of columns 
+in the first multiplier is equal to the number of rows in the second.
+
+* `Matrix` == `Matrix` -> `bool`
+
+* `Vector` % `Vector` -> `float`
+
+> Operator `%` returns scalar product of two given vectors.
+
+* `Vector` ** `Vector` -> `Vector`
+
+> Operator `**` returns vector product of two given vectors.
+
+* `Vector` / `float` -> `float`
+
+**Usage example:**
+
 ```
 from classes import *
 
@@ -144,52 +205,6 @@ vector_1[0][0] = element
 
 print(vector_1 ** vector_2)
 ```
-Fields:
-
-> values - return elements of given vector in list[int, float] or list[list[int, float]] type (depends on horizontal or vertical the vector is).
-
-> size - return a size of given vector.
-
-> is_transposed - return a boolean value (if given vector is horizontal, the field would be False, if vertical - True).
-
-Methods of Vector are inherited from Matrix.
-
-All methods are called like that: <class_name>.<method_name>(<parameters>)
-
-Explanation for methods description: <method_name>(<parameter>: <input_type>) -> <output_type>
-
-Methods:
-
-> as_matrix() -> Matrix - return a matrix version of given vector.
-
-> transpose() -> Vector - create a transposed version of given vector.
-
-> rotate(axes_indecies: list[int], angle: float) -> Vector - create a rotated vector by two given axes and angle (n-dimensional rotation).
-
-> len() -> {int, float} - return length of a vector.
-
-Also this class supports usual arithmetic operations, that are allowed with matrices. So are they:
-
-> vector_1 + vector_2 -> Vector
-
-> vector_1 - vector_2 -> Vector
-
-> vector_1 * vector_2 -> Vector (vector should be of correct size, like: 1xm * mx1, where m if of real type)
-
-> vector_1 ** vector_2 -> Vector (vector product of given vectors in arbitrary VectorSpace)
-
-> vector_1 & vector_2 -> {int, float} (scalar product of two given vectors)
-
-> vector_1 == vector_2 -> Boolean
-
-> vector * {float, int} == {float, int} * vector -> Vector
-
-> vector / {int, float} -> Vector
-
-There are several functions, providing more comfort while working with that code. For example:
-
-> vector[i] - return an element, placed on position i.
-> vector[i] = {float, int} - place an int or float element in position i.
 
 ***
 
