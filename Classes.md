@@ -1,16 +1,34 @@
+There is some information about classes in the Graphic Engine project. 🐬
+
+***
+
 ### **Classes**
-There is some information about assignment class.
-### **Usage in Classes definitions**
-```
+
+There are four classes for working with dimensions:
+
+* Matrix
+
+* Vector
+
+* Point
+
+* VectorSpace
+
+* CoordinateSystem
+
+This command will import classes into code:
+
+```python
 from classes import *
 ```
-Classes includes all essential objects to work with three dimensions. 
-This would be: Matrix, Vector, Point, VectorSpace, CoordinateSystem.
 
-Matrix
+***
+
+### **Matrix**
+
 Initialization example:
 
-```
+```python
 matrix = Matrix([[1, 2], [3, 4]])
 ```
 Initialization can be provided, using list[list[float]] and Vector.
@@ -88,7 +106,10 @@ There are several functions, providing more comfort while working with that code
 
 > matrix[i][j] = {float, int} - place an int or float element in row i and column j.
 
-### Vector
+***
+
+### **Vector**
+
 Initialization example:
 
 > vector_1 = Vector([1, 2, 3]) # horizontal vector
@@ -161,7 +182,11 @@ There are several functions, providing more comfort while working with that code
 
 > vector[i] - return an element, placed on position i.
 > vector[i] = {float, int} - place an int or float element in position i.
-### Point
+
+***
+
+### **Point**
+
 Initialization example:
 
 ```
@@ -179,7 +204,10 @@ There are only three operations allowed within this class, due to geometric logi
 
 > point - vector -> Point
 
-### VectorSpace
+***
+
+### **VectorSpace**
+
 Initialization example:
 ```
 vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
@@ -198,7 +226,10 @@ Methods:
 
 > as_vector(point: Point) -> Vector - return a radius-vector of a given point in arbitrary VectorSpace.
 
-### CoordinateSystem
+***
+
+### **CoordinateSystem**
+
 Fields:
 
 > initial_point - return a point of Point type, that if fundamental in coordinate system.
