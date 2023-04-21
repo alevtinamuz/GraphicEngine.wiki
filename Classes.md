@@ -6,7 +6,7 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 **There are four classes for working with dimensions:**
 
-* [Matrix](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#matrix)
+* [Matrix](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes#matrix)
 
 * [Vector](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#vector)
 
