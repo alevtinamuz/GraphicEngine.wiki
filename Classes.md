@@ -2,7 +2,7 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 ***
 
-# **Classes**
+# **What classes?**
 
 **There are four classes for working with dimensions:**
 
