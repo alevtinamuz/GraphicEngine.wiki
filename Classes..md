@@ -18,7 +18,7 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 ***
 
-№ **How to import this classes:**
+# **How to import this classes:**
 
 ```python
 from math_classes import *
