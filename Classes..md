@@ -16,7 +16,7 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 * [CoordinateSystem](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#coordinatesystem)
 
-**This command will import this classes:**
+**How to import this classes:**
 
 ```python
 from math_classes import *
