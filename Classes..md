@@ -30,9 +30,9 @@ from math_classes import *
 
 * `elements` - return elements of given matrix in `list[list[float]]` type.
 
-* `rows` - return number of rows of given matrix.
+* `rows` - return count of rows of given matrix.
 
-* `columns` - return number of columns of given matrix.
+* `columns` - return count of columns of given matrix.
 
 **Initialization example:**
 
@@ -122,7 +122,7 @@ matrix_division = matrix_1 / 8
 
 * `vector` - returns elements of given vector in `list[float]` or `list[list[float]]` type.
 
-* `dimension` - returns size of given vector.
+* `dimension` - returns dimension of given vector.
 
 * `is_transpose` - returns a `bool` value (if vector is horizontal = False, if vector is vertical = True).
 
@@ -142,8 +142,6 @@ vector_2 = Vector([1.0], [2.0], [3.0])
 ```
 
 **Methods:**
-
-> Methods of `Vector` are inherited from `Matrix`.
 
 * `as_matrix(Vector)` -> `Matrix` - returns a matrix version of given vector.
 
@@ -188,80 +186,118 @@ in the first multiplier is equal to the number of rows in the second.
 
 **Usage example:**
 
-```
+```python
 from classes import *
 
 vector_1 = Vector([1, 2, 3])
 vector_2 = Matrix([1, 2, 4])
 
-vector_3 = (vector_1 + vector_2).transpose()
-vector_3_transposed = vector_3.transpose()
+vector_as_matrix = vector_1.as_matrix()
+vectors_scalar_product = vector_1.scalar_product(vector_2)
+# or vectors_scalar_product = vector_1 % vector_2
+vectors_vector_product = vector_1.vector_product(vector_2)
+# or vectors_vector_product = vector_1 ** vector_2
+vector_length = vector_1.length()
+vector_transpose = vector_1.transpose()
+rotation_matrix = vector_1.rotate(1, 0, 90)
 
-scalar = (vector_1 & vector_3)*2
-
-element = vector_4[0][0]
-
-vector_1[0][0] = element
-
-print(vector_1 ** vector_2)
+vectors_additional = vector_1 + vectors_2
+vectors_difference = vector_1 - vector_2
+multiply_vector_by_scalar = 5 * vector_1 * 8
+multiplying_of_two_vectors = matrix_1 * matrix_2
+# The operation of multiplying two matrices is feasible only if the number of columns 
+# in the first multiplier is equal to the number of rows in the second.
+vectors_equal = (vector_1 == vetor_2)
+vector_division = vector_1 / 5
 ```
 
 ***
 
 # **Point**
 
-Initialization example:
+**Fields:**
 
+* dimension - returns dimension of given point.
+
+**Initialization example:**
+
+```python
+point = Point([1.0, 2.0, 3.0])
+# dimension = 3
 ```
+
+**Available point operations:**
+
+* `Point` - `Vector` -> `Point`
+
+* `Point` + `Vector` -> `Point`
+
+* `Vector` + `Point` -> `Point`
+
+**Usage example:**
+
+```python
+from classes import *
+
 point = Point([1, 2, 3])
+vector = Vector([1, 2, 4])
+
+additional_vector_with_point = vector + point
+additional_point_with_vector = point + vector
+difference_point_with_vector = point - vector
 ```
-Fields:
-
-> size - return a size of given point.
-
-There are only three operations allowed within this class, due to geometric logic.
-
-> point_1 == point_2 -> Boolean
-
-> point + vector == vector + point -> Point
-
-> point - vector -> Point
 
 ***
 
 # **VectorSpace**
 
-Initialization example:
-```
+**Fields:**
+
+* basis - returns `Matrix` of basis vectors.
+
+* size - returns size of basis.
+
+**Initialization example:**
+
+```python
 vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
+
+# basis = Matrix([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
+# size = 3
 ```
-Initialization can be provided, using only list[Vector].
 
-Fields:
+**Methods:**
 
-> basis - return a Matrix of basis vectors.
+* `scalar_product(VectorSpace, Vector, Vector)` -> `float` - returns scalar product of the gram matrix composed of a basis and two vectors.
 
-> size - return a size of basis (number of vectors in basis).
+*  `as_vector(VectorSpace, Point)` -> `Vector` - splits a point by a basis vectors.
 
-Methods:
+**Usage example:**
 
-> scalar_product(vector_1: Vector, vector_2: Vector) -> {int, float} - return a scalar product in arbitrary VectorSpace.
+```python
+from classes import *
 
-> as_vector(point: Point) -> Vector - return a radius-vector of a given point in arbitrary VectorSpace.
+vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
+vector_1 = Vector([1.0, 2.0, 3.0])
+vector_2 = Vector([2.0, 4.0, 6.0])
+
+scalar_product = vector_space.scalar_product(vector_1, vector_2)
+as_vector = vector_space.as_vector
+```
 
 ***
 
 # **CoordinateSystem**
 
-Fields:
+**Fields:**
 
-> initial_point - return a point of Point type, that if fundamental in coordinate system.
+* `point` - returns Point.
 
-> vs - return a VectorSpace type object.
+* `vector_space` - returns VectorSpace.
 
-Initialization example:
-```
-point = Point([1, 2, 3])
+**Initialization example:**
+
+```python
+point = Point([1.0, 2.0, 3.0])
 vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
-coordinate_system = CoordinateSystem(point, vector_space)
 ```
