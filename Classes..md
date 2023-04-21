@@ -6,15 +6,15 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 **There are four classes for working with dimensions:**
 
-* [Matrix](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#matrix)
+* [Matrix](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#matrix)
 
-* [Vector](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#vector)
+* [Vector](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#vector)
 
-* [Point](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#point)
+* [Point](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#point)
 
-* [VectorSpace](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#vectorspace)
+* [VectorSpace](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#vectorspace)
 
-* [CoordinateSystem](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./_edit#coordinatesystem)
+* [CoordinateSystem](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#coordinatesystem)
 
 **This command will import this classes:**
 
