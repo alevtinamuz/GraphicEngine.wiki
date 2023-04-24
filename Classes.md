@@ -14,7 +14,7 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 * [VectorSpace](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes#vectorspace)
 
-* [CoordinateSystem](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#coordinatesystem)
+* [CoordinateSystem](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes#coordinatesystem)
 
 ***
 
