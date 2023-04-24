@@ -300,6 +300,8 @@ as_vector = vector_space.as_vector
 **Initialization example:**
 
 ```python
+from classes import *
+
 point = Point([1.0, 2.0, 3.0])
 vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
 ```
