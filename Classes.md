@@ -8,11 +8,11 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 * [Matrix](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes#matrix)
 
-* [Vector](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#vector)
+* [Vector](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes#vector)
 
-* [Point](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#point)
+* [Point](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes#point)
 
-* [VectorSpace](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#vectorspace)
+* [VectorSpace](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes#vectorspace)
 
 * [CoordinateSystem](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes./#coordinatesystem)
 
