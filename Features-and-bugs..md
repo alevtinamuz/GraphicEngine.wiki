@@ -1,9 +1,6 @@
 ### What's new?
 
 1 lab:
-
-In file LowMathClasess: 
-
 - [x] Matrix class.
 - [x] Vector class.
 - [x] Point class.
@@ -21,14 +18,11 @@ In file LowMathClasess:
 - [x] Engine exception file.
 - [ ] File which tests BasicClasses.py.
 - [ ] Wiki page about BasicClasses.py.
-
-In file BasicClasses: 
-
 - [x] Ray class.
 - [x] Identifier class(with uuid4 generator).
 - [x] Entity class.
 - [x] Entities List class.
-- [x] Game class(which contains Object(Entity) and Camera(Object) class.
+- [x] Game class(which contains Object(Entity) and Camera(Object) classes).
 
 ***
 
