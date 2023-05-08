@@ -11,7 +11,6 @@
 - [x] Wiki page about LowMathClasses.py.
 - [x] File which tests LowMathClasses.py.
 - [x] Math exceptions file.
-- [x] Some work for classes.
 - [x] Rotation matrix.
 
 3 lab:
@@ -26,4 +25,8 @@
 
 ***
 
-### Bugs...
+### Other:
+
+- [x] Removed extra 'else'.
+- [x] The code has been moved from operators to methods.
+- [x] New library 'Union'.
