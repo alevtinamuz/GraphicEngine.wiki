@@ -21,20 +21,19 @@ There is some information about classes in the Graphic Engine project. 🐬
 # **How to import this classes:**
 
 ```python
-from math_classes import *
+from lib.Math.LowLevelMath import *
 ```
-
 ***
 
 # **Matrix**
 
 **Fields:**
 
-* `elements` - return elements of given matrix in `list[list[float]]` type.
+* `elements` - contains elements of given matrix in `list[list[float]]` type.
 
-* `rows` - return count of rows of given matrix.
+* `rows` - contains count of rows of given matrix.
 
-* `columns` - return count of columns of given matrix.
+* `columns` - contains count of columns of given matrix.
 
 **Initialization example:**
 
@@ -89,7 +88,7 @@ in the first multiplier is equal to the number of rows in the second.
 **Usage example:**
 
 ```python
-from math_classes import *
+from lib.Math.LowLevelMath import *
 
 matrix_1 = Matrix([[2.0, 3.0],
                    [5.1, 3.8],
@@ -122,11 +121,11 @@ matrix_division = matrix_1 / 8
 
 **Fields:**
 
-* `vector` - returns elements of given vector in `list[float]` or `list[list[float]]` type.
+* `vector` - contains elements of given vector in `list[float]` or `list[list[float]]` type.
 
-* `dimension` - returns dimension of given vector.
+* `dimension` - contains dimension of given vector.
 
-* `is_transpose` - returns a `bool` value (if vector is horizontal = False, if vector is vertical = True).
+* `is_transpose` - contains a `bool` value (if vector is horizontal = False, if vector is vertical = True).
 
 **Initialization example:**
 
@@ -189,7 +188,7 @@ in the first multiplier is equal to the number of rows in the second.
 **Usage example:**
 
 ```python
-from classes import *
+from lib.Math.LowLevelMath import *
 
 vector_1 = Vector([1, 2, 3])
 vector_2 = Matrix([1, 2, 4])
@@ -219,7 +218,7 @@ vector_division = vector_1 / 5
 
 **Fields:**
 
-* dimension - returns dimension of given point.
+* dimension - contains dimension of given point.
 
 **Initialization example:**
 
@@ -239,7 +238,7 @@ point = Point([1.0, 2.0, 3.0])
 **Usage example:**
 
 ```python
-from classes import *
+from lib.Math.LowLevelMath import *
 
 point = Point([1, 2, 3])
 vector = Vector([1, 2, 4])
@@ -255,9 +254,9 @@ difference_point_with_vector = point - vector
 
 **Fields:**
 
-* basis - returns `Matrix` of basis vectors.
+* basis - contains `Matrix` of basis vectors.
 
-* size - returns size of basis.
+* size - contains size of basis.
 
 **Initialization example:**
 
@@ -277,7 +276,7 @@ vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 
 **Usage example:**
 
 ```python
-from classes import *
+from lib.Math.LowLevelMath import *
 
 vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
 vector_1 = Vector([1.0, 2.0, 3.0])
@@ -293,14 +292,14 @@ as_vector = vector_space.as_vector
 
 **Fields:**
 
-* `point` - returns Point.
+* `point` - contains Point.
 
-* `vector_space` - returns VectorSpace.
+* `vector_space` - contains VectorSpace.
 
 **Initialization example:**
 
 ```python
-from classes import *
+from lib.Math.LowLevelMath import *
 
 point = Point([1.0, 2.0, 3.0])
 vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 1])])
