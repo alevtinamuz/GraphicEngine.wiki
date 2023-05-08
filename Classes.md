@@ -8,7 +8,7 @@ There is some information about classes in the Graphic Engine project. 🐬
 ## **Math classes**
 
 
-## **There are four classes for working with dimensions:**
+### **There are four classes for working with dimensions:**
 
 * [Matrix](https://github.com/alevtinamuz/GraphicEngine/wiki/Classes#matrix)
 
@@ -22,14 +22,14 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 ***
 
-# **How to import this classes:**
+### **How to import this classes:**
 
 ```python
 from lib.Math.LowLevelMath import *
 ```
 ***
 
-# **Matrix**
+### **Matrix**
 
 **Fields:**
 
@@ -121,7 +121,7 @@ matrix_division = matrix_1 / 8
 
 ***
 
-# **Vector**
+### **Vector**
 
 **Fields:**
 
@@ -218,7 +218,7 @@ vector_division = vector_1 / 5
 
 ***
 
-# **Point**
+### **Point**
 
 **Fields:**
 
@@ -254,7 +254,7 @@ difference_point_with_vector = point - vector
 
 ***
 
-# **VectorSpace**
+### **VectorSpace**
 
 **Fields:**
 
@@ -292,7 +292,7 @@ as_vector = vector_space.as_vector
 
 ***
 
-# **CoordinateSystem**
+### **CoordinateSystem**
 
 **Fields:**
 
