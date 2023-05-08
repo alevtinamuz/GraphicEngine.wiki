@@ -22,6 +22,7 @@
 - [x] Entity class.
 - [x] Entities List class.
 - [x] Game class(which contains Object(Entity) and Camera(Object) classes).
+- [x] New function 'normalize' in Vector class.
 
 ***
 
