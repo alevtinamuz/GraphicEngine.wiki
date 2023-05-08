@@ -311,4 +311,4 @@ vector_space = VectorSpace([Vector([1, 0, 0]), Vector([0, 1, 0]), Vector([0, 0, 
 
 ***
 
-## **Engine classes
+## **Engine classes**
