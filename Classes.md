@@ -4,9 +4,10 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 # **What classes?**
 
+***
+
 ## **Math classes**
 
-***
 
 **There are four classes for working with dimensions:**
 
