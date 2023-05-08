@@ -31,3 +31,4 @@
 - [x] Removed extra 'else'.
 - [x] The code has been moved from operators to methods.
 - [x] New library 'Union'.
+- [x] New method 'rotate_three_dimensional'.
