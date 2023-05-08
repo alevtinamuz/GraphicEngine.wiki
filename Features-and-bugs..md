@@ -1,7 +1,7 @@
 ### What's new?
 
 1 lab:
-### in file LowMathClasess: 
+In file LowMathClasess: 
 - [x] Matrix class.
 - [x] Vector class.
 - [x] Point class.
@@ -19,7 +19,7 @@
 - [x] Engine exception file.
 - [ ] File which tests BasicClasses.py.
 - [ ] Wiki page about BasicClasses.py.
-### in file BasicClasses: 
+In file BasicClasses: 
 - [x] Ray class.
 - [x] Identifier class(with uuid4 generator).
 - [x] Entity class.
