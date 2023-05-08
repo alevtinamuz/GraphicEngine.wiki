@@ -4,7 +4,6 @@ There is some information about classes in the Graphic Engine project. 🐬
 
 # **What classes?**
 
-***
 
 ## **Math classes**
 
